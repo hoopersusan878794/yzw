@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="robots" content="index,follow">
+<meta name="bingbot" content="index,follow">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+<title>www._热门影视资源站_高清剧集在线观看</title>
+<meta name="description" content="www.平台每日更新海量热门影视资源，覆盖电视剧、电影、综艺、动漫全品类。支持高清在线观看与极速下载，智能解析全网播放源。提供独播剧抢先看、经典老片高清修复等特色内容，助你轻松追遍全网好剧。现在就进独播库开启观影新体验。">
+<meta name="keywords" content="www.,影视资源下载,高清在线观看,热门剧集,独播库APP,最新电影下载">
+<style>
+:root{
+--brand-primary:#A78BFA;
+--brand-secondary:#34D399;
+--brand-glow:rgba(167,139,250,.35);
+--bg-dark:#0B0F19;
+--bg-deep:#111827;
+--text-light:#F3F4F6;
+--text-muted:#9CA3AF;
+--card-bg:rgba(255,255,255,.07);
+--card-border:rgba(255,255,255,.08);
+--radius-lg:24px;
+--radius-pill:70px;
+--shadow-hover:0 16px 50px rgba(0,0,0,.55);
+--maxw:1200px;
+--spouse:160px;
+--nav-h:60px
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;
+background:radial-gradient(circle at 15% 30%,rgba(167,139,250,.12),transparent 45%),radial-gradient(circle at 85% 70%,rgba(52,211,153,.08),transparent 40%),linear-gradient(160deg,#0B0F19 0%,#111827 100%);
+color:var(--text-light);font-size:16px;line-height:1.9;overflow-x:hidden;min-height:100vh
+}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+img{max-width:100%;display:block}
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--brand-primary),var(--brand-secondary));z-index:9999;width:0%;transition:width .1s linear}
+canvas#particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+/* ===== 导航栏 ===== */
+#main-nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--nav-h);background:rgba(11,15,25,.82);backdrop-filter:blur(15px);border-bottom:1px solid rgba(255,255,255,.06)}
+#main-nav .container{display:flex;align-items:center;justify-content:space-between;height:100%}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:42px;height:42px;flex-shrink:0}
+.logo span{font-size:20px;font-weight:700;letter-spacing:.5px;color:#fff}
+.nav-menu{display:flex;gap:32px}
+.nav-menu a{font-size:14px;color:var(--text-muted);transition:.25s;letter-spacing:.3px}
+.nav-menu a:hover{color:var(--brand-primary)}
+@media(max-width:768px){.nav-menu{display:none}}
+/* ===== Banner ===== */
+#banner{min-height:600px;height:65vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:80px 0 20px}
+#banner::before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;background:rgba(167,139,250,.2);filter:blur(100px);top:-120px;right:-80px;animation:pulse 6s ease-in-out infinite alternate}
+#banner::after{content:'';position:absolute;width:400px;height:400px;border-radius:50%;background:rgba(52,211,153,.15);filter:blur(90px);bottom:-100px;left:20%;animation:pulse 8s ease-in-out infinite alternate-reverse}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.12);opacity:1}}
+.banner-container{display:flex;align-items:center;justify-content:space-between;gap:60px;width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.banner-left{flex:1;max-width:540px;position:relative;z-index:2;animation:fadeUp .8s ease-out}
+.float-tag{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.92);color:#1a1a2e;border-radius:30px;padding:6px 16px;font-size:13px;font-weight:600;box-shadow:0 4px 20px rgba(0,0,0,.15);margin-bottom:20px}
+.float-tag::after{content:'→';font-size:16px}
+.banner-left h1{font-size:52px;font-weight:800;line-height:1.2;color:#fff;margin-bottom:12px;letter-spacing:1px}
+.banner-left h1 .accent{color:var(--brand-primary)}
+.banner-desc{color:var(--text-muted);font-size:16px;line-height:1.8;margin-bottom:22px}
+.banner-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.banner-tags span{background:rgba(255,255,255,.09);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.12);padding:6px 16px;border-radius:24px;font-size:13px;color:var(--text-light)}
+.btn-row{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:30px;font-size:15px;font-weight:600;transition:.3s;cursor:pointer;border:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand-primary),var(--brand-secondary));color:#0B0F19}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(167,139,250,.4)}
+.btn-outline{background:transparent;color:var(--text-light);border:1.5px solid rgba(255,255,255,.4)}
+.btn-outline:hover{transform:translateY(-3px);border-color:var(--brand-primary);color:var(--brand-primary);box-shadow:0 8px 25px rgba(167,139,250,.2)}
+/* 显示器 */
+.banner-right{flex:0 1 520px;position:relative;z-index:2;animation:fadeUp 1s ease-out .2s both}
+.monitor{background:#131a2b;border-radius:20px;border:2px solid rgba(255,255,255,.15);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 8px rgba(0,0,0,.25);overflow:hidden}
+.monitor-top{height:20px;background:#1b2337;display:flex;align-items:center;padding:0 14px;gap:6px}
+.monitor-top i{width:10px;height:10px;border-radius:50%;display:block}
+.monitor-top i:nth-child(1){background:#ff5f5f}
+.monitor-top i:nth-child(2){background:#f5c15a}
+.monitor-top i:nth-child(3){background:#4cd964}
+.monitor-body{display:flex;padding:18px;gap:16px;min-height:260px}
+.mono-left{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:0 0 70px}
+.mono-icon{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,var(--brand-primary),var(--brand-secondary));display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff}
+.mono-name{font-size:12px;color:var(--text-muted);text-align:center}
+.mono-center{flex:1;display:flex;align-items:center;justify-content:center}
+.mono-right{flex:0 0 130px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.mono-info{display:flex;justify-content:space-between;font-size:12px;color:var(--text-muted);border-bottom:1px solid rgba(255,255,255,.06);padding-bottom:6px}
+.mono-info b{color:var(--text-light);font-weight:600}
+.mono-info span:last-child{color:var(--brand-secondary)}
+@media(max-width:992px){.banner-container{flex-direction:column;padding-top:40px}.banner-right{max-width:460px;width:100%}.banner-left h1{font-size:38px}}
+@media(max-width:576px){#banner{height:auto}#banner{min-height:auto}.banner-desc{font-size:14px}.btn{padding:10px 20px;font-size:14px}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+/* ===== 通用标题 ===== */
+.section-header{text-align:center;margin-bottom:60px}
+.section-header h2{font-size:34px;font-weight:800;letter-spacing:.5px;margin-bottom:10px}
+.section-header h2 em{font-style:normal;color:var(--brand-primary)}
+.section-header p{color:var(--text-muted);font-size:15px}
+.section-divider{width:48px;height:3px;background:linear-gradient(90deg,var(--brand-primary),var(--brand-secondary));border-radius:3px;margin:16px auto 0}
+/* ===== 核心优势 ===== */
+#section-advantage{padding:80px 0;position:relative}
+.advantage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:var(--maxw);margin:0 auto}
+.advantage-card{background:rgba(255,255,255,.07);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-pill);padding:38px 28px;text-align:center;transition:.4s}
+.advantage-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover);border-color:rgba(167,139,250,.45);background:rgba(255,255,255,.12)}
+.adv-icon{width:64px;height:64px;border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 22px;background:linear-gradient(135deg,var(--brand-primary),var(--brand-secondary))}
+.adv-card h3{font-size:18px;font-weight:700;margin-bottom:12px;color:#fff}
+.adv-card p{font-size:14px;color:var(--text-muted);line-height:1.75}
+@media(max-width:992px){.advantage-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:576px){.advantage-grid{grid-template-columns:1fr}}
+/* ===== 精选视频 ===== */
+#section-video{padding:80px 0}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:var(--maxw);margin:0 auto}
+.video-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-lg);overflow:hidden;transition:.4s}
+.video-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(52,211,153,.35)}
+.video-thumbnail{height:200px;position:relative;display:block;background:linear-gradient(135deg,#1e2a78,#402b7f)}
+.video-thumbnail .ctag{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);border-radius:20px;padding:4px 12px;font-size:12px;display:flex;align-items:center;gap:5px;color:#fff}
+.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;font-size:20px;color:#1a1a2e;box-shadow:0 8px 30px rgba(0,0,0,.3);transition:.3s}
+.play-btn:hover{transform:translate(-50%,-50%) scale(1.08)}
+.video-duration{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.65);border-radius:12px;padding:3px 10px;font-size:12px;color:#fff}
+.video-info{padding:20px}
+.video-title{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:10px}
+.video-desc{font-size:14px;color:var(--text-muted);line-height:1.8;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:12px;min-height:50px}
+.video-meta{display:flex;gap:18px;margin-bottom:12px}
+.video-meta span{font-size:13px;color:var(--text-muted)}
+.video-meta i{margin-right:4px;color:var(--brand-secondary)}
+.video-tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag-video{background:var(--brand-primary);color:#0B0F19;border-radius:16px;padding:3px 12px;font-size:12px;font-weight:600}
+.tag{background:rgba(255,255,255,.12);color:var(--text-muted);border-radius:16px;padding:3px 10px;font-size:12px}
+@media(max-width:992px){.video-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:576px){.video-grid{grid-template-columns:1fr}}
+/* ===== 相关资讯 ===== */
+#section-news{padding:80px 0}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:var(--maxw);margin:0 auto;grid-auto-rows:1fr}
+.news-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;min-height:240px;transition:.4s}
+.news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(167,139,250,.35)}
+.news-date{font-size:13px;color:var(--brand-primary);margin-bottom:14px}
+.news-title{font-size:17px;font-weight:700;line-height:1.5;margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:52px}
+.news-excerpt{font-size:14px;color:var(--text-muted);line-height:1.8;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:16px;flex:1}
+.news-link{margin-top:auto;font-size:14px;color:var(--text-muted);transition:.3s}
+.news-link:hover{color:var(--brand-primary)}
+@media(max-width:992px){.news-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:576px){.news-grid{grid-template-columns:1fr}}
+/* ===== FAQ ===== */
+#section-faq{padding:80px 0}
+.faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.faq-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-lg);padding:0;transition:.4s;overflow:hidden}
+.faq-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.faq-q{display:flex;align-items:center;gap:14px;padding:22px 28px;cursor:pointer;user-select:none}
+.faq-q i{color:var(--brand-primary);font-size:18px;width:24px;text-align:center}
+.faq-q h3{font-size:17px;font-weight:700;color:var(--brand-primary);flex:1}
+.faq-q .chevron{flex-shrink:0;transition:.3s}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;padding:0 28px;line-height:1.85;font-size:14px;color:var(--text-muted)}
+.faq-card.active .faq-a{max-height:500px;padding-bottom:24px}
+.faq-card.active .chevron{transform:rotate(180deg)}
+.faq-a ul{padding:0;margin:0}
+.faq-a li{position:relative;padding:6px 0 6px 20px}
+.faq-a li::before{content:'▸';position:absolute;left:0;color:var(--brand-secondary)}
+@media(max-width:576px){.faq-q{padding:16px}.faq-a{padding:0 20px}}
+/* ===== 评论留言 ===== */
+#section-comment{padding:80px 0}
+.comment-wrap{max-width:var(--maxw);margin:0 auto;display:flex;gap:40px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:24px;padding:40px}
+.comment-form{flex:0 0 380px}
+.comment-form .inner{background:rgba(255,255,255,.05);border-radius:var(--radius-lg);padding:28px;border:1px solid rgba(255,255,255,.06)}
+.comment-form input,.comment-form textarea{width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 16px;color:var(--text-light);font-size:14px;margin-bottom:16px;outline:none;transition:.3s;resize:vertical}
+.comment-form input::placeholder,.comment-form textarea::placeholder{color:rgba(255,255,255,.35)}
+.comment-form input:focus,.comment-form textarea:focus{border-color:var(--brand-primary)}
+.comment-form textarea{min-height:120px}
+.comment-btn{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--brand-primary),var(--brand-secondary));border:none;color:#0B0F19;font-weight:700;font-size:14px;padding:10px 24px;border-radius:24px;cursor:pointer;transition:.3s}
+.comment-btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(167,139,250,.35)}
+.comment-list{flex:1;max-height:600px;overflow-y:auto;padding-right:8px}
+.comment-list::-webkit-scrollbar{width:6px}
+.comment-list::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:6px}
+.comment-card{background:rgba(255,255,255,.05);border-radius:18px;padding:20px;margin-bottom:14px;border:1px solid rgba(255,255,255,.05)}
+.comment-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.c-avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand-primary),var(--brand-secondary));display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;flex-shrink:0}
+.c-name{font-size:14px;font-weight:600;flex:1}
+.c-date{font-size:12px;color:var(--text-muted)}
+.c-tags{margin-bottom:6px}
+.c-tags span{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.1);border-radius:12px;padding:2px 10px;font-size:12px;color:var(--text-muted);margin-right:6px}
+.c-content{font-size:14px;color:var(--text-light);line-height:1.75;margin-bottom:8px}
+.c-footer{display:flex;justify-content:space-between;font-size:13px;color:var(--text-muted)}
+.c-footer .reply{cursor:pointer;transition:.3s}
+.c-footer .reply:hover{color:var(--brand-primary)}
+.like-btn i{margin-right:4px;color:var(--brand-secondary);cursor:pointer}
+.load-more{text-align:center;padding:16px 0;color:var(--text-muted);font-size:14px}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.load-more i{animation:bounce 1.5s infinite}
+@media(max-width:992px){.comment-wrap{flex-direction:column}.comment-form{flex:auto;width:100%}}
+/* ===== 页脚 ===== */
+footer{background:rgba(11,15,25,.9);border-top:1px solid rgba(255,255,255,.06);padding:30px 20px;text-align:center;color:var(--text-muted);font-size:13px;line-height:1.9}
+footer span{color:var(--brand-primary)}
+/* ===== 通用动画 ===== */
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<canvas id="particles"></canvas>
+<!-- ===== 固定导航栏 ===== -->
+<nav id="main-nav">
+<div class="container">
+<div class="logo">
+<svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="40" height="40" rx="10" fill="url(#lg)" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>
+<defs><linearGradient id="lg" x1="0" y1="0" x2="42" y2="42"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#34D399"/></linearGradient></defs>
+<path d="M15 13L29 21L15 29V13Z" fill="#0B0F19"/>
+</svg>
+<span>独播库</span>
+</div>
+<ul class="nav-menu">
+<li><a href="#banner">首页</a></li>
+<li><a href="#section-video">热门视频</a></li>
+<li><a href="#section-news">资讯</a></li>
+<li><a href="#section-faq">FAQ</a></li>
+<li><a href="#section-comment">留言</a></li>
+</ul>
+</div>
+</nav>
+<!-- ===== 首屏Banner ===== -->
+<section id="banner">
+<div class="banner-container">
+<div class="banner-left">
+<div class="float-tag">www. 全新版</div>
+<h1>独播库<em class="accent">下载</em> 畅享全站热播</h1>
+<p class="banner-desc">聚合海量高清影视资源,每日更新热门剧集与院线大片。智能解析全网播放源,支持秒开在线观看或极速下载。</p>
+<div class="banner-tags">
+<span>4K HDR</span><span>独播剧抢先看</span><span>极速下载</span><span>智能过滤</span>
+</div>
+<div class="btn-row">
+<a href="#section-video" class="btn btn-primary">立即观看</a>
+<a href="#section-advantage" class="btn btn-outline">功能介绍</a>
+</div>
+</div>
+<div class="banner-right">
+<div class="monitor">
+<div class="monitor-top"><i></i><i></i><i></i></div>
+<div class="monitor-body">
+<div class="mono-left">
+<div class="mono-icon">▶</div>
+<div class="mono-name">独播库</div>
+</div>
+<div class="mono-center">
+<svg width="150" height="150" viewBox="0 0 150 150">
+<circle cx="75" cy="75" r="62" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10"/>
+<circle cx="75" cy="75" r="62" fill="none" stroke="url(#ringGrad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="300 90" stroke-dashoffset="20" transform="rotate(-90 75 75)"/>
+<defs><linearGradient id="ringGrad" x1="0" y1="0" x2="150" y2="150"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#34D399"/></linearGradient></defs>
+<text x="75" y="70" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold">85%</text>
+<text x="75" y="90" text-anchor="middle" fill="#9CA3AF" font-size="10">今日更新</text>
+</svg>
+</div>
+<div class="mono-right">
+<div class="mono-info"><span>片库总量</span><b>32,000+</b></div>
+<div class="mono-info"><span>今日更新</span><b>128部</b></div>
+<div class="mono-info"><span>高清占比</span><b>95%</b></div>
+<div class="mono-info"><span>播放峰值</span><b>8.3万</b></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===== 核心优势 ===== -->
+<section id="section-advantage">
+<div class="section-header">
+<h2>为什么选择<em>独播库</em></h2>
+<p>从播放体验到内容覆盖,全方位极致优化</p>
+</div>
+<div class="advantage-grid">
+<div class="advantage-card fade-in">
+<div class="adv-icon">⚡</div>
+<h3>闪电秒播</h3>
+<p>智能解析全网超3000条播放源,自动切换最快线路,平均起播速度仅0.8秒,告别卡顿等待。</p>
+</div>
+<div class="advantage-card fade-in">
+<div class="adv-icon">📺</div>
+<h3>4K画质体验</h3>
+<p>覆盖4K HDR、1080P蓝光等多清晰度资源,自适应播放器完整保留色彩细节与原生帧率。</p>
+</div>
+<div class="advantage-card fade-in">
+<div class="adv-icon">📂</div>
+<h3>极速下载</h3>
+<p>内置多线程加速协议,可批量采集全剧资源,离线缓存到本地最高支持8K超清画质。</p>
+</div>
+<div class="advantage-card fade-in">
+<div class="adv-icon">🕐</div>
+<h3>每日更新</h3>
+<p>热门在播剧集最快30分钟同步上线,豆瓣高分电影、小众冷门佳作都为你一网打尽。</p>
+</div>
+<div class="advantage-card fade-in">
+<div class="adv-icon">🛡️</div>
+<h3>无广告干扰</h3>
+<p>订阅制纯净播放环境,无弹窗无广告插件,观看全程不被无关内容打扰,专注沉浸式追剧。</p>
+</div>
+<div class="advantage-card fade-in">
+<div class="adv-icon">🌐</div>
+<h3>全端同步</h3>
+<p>支持手机、平板、电视、电脑全平台无缝同步播放记录,外出回家随时续播上次进度。</p>
+</div>
+</div>
+</section>
+<!-- ===== 精选视频 ===== -->
+<section id="section-video">
+<div class="section-header">
+<h2>精选<em>热门视频</em></h2>
+<p>编辑每日甄选高质量内容,覆盖各个题材</p>
+</div>
+<div class="video-grid">
+<div class="video-card fade-in">
+<div class="video-thumbnail" style="background:linear-gradient(135deg,#1e2a78,#402b7f)">
+<span class="ctag"><i>📺</i> 科幻</span>
+<button class="play-btn">▶</button>
+<span class="video-duration">24:36</span>
+</div>
+<div class="video-info">
+<h3 class="video-title">《三体》古筝行动超清完整版</h3>
+<p class="video-desc">纳米丝切割巨轮的硬核科幻名场面,高度还原原著中人类与外星文明首次交锋。</p>
+<div class="video-meta"><span><i>👁</i>628万</span><span><i>👍</i>3.2万</span></div>
+<div class="video-tags"><span class="tag-video">主推</span><span class="tag">IP改编</span><span class="tag">名场面</span></div>
+</div>
+</div>
+<div class="video-card fade-in">
+<div class="video-thumbnail" style="background:linear-gradient(135deg,#0f4c5c,#1b6a86)">
+<span class="ctag"><i>🎬</i> 悬疑</span>
+<button class="play-btn">▶</button>
+<span class="video-duration">18:12</span>
+</div>
+<div class="video-info">
+<h3 class="video-title">《漫长的季节》全集解说·第11期</h3>
+<p class="video-desc">王响追凶二十年的真相终于浮出水面,悬疑背后是时代悲歌与父爱的深沉。</p>
+<div class="video-meta"><span><i>👁</i>310万</span><span><i>👍</i>2.5万</span></div>
+<div class="video-tags"><span class="tag-video">主推</span><span class="tag">深度解读</span><span class="tag">高分剧</span></div>
+</div>
+</div>
+<div class="video-card fade-in">
+<div class="video-thumbnail" style="background:linear-gradient(135deg,#6d2e6d,#b057a6)">
+<span class="ctag"><i>❤️</i> 治愈</span>
+<button class="play-btn">▶</button>
+<span class="video-duration">12:48</span>
+</div>
+<div class="video-info">
+<h3 class="video-title">《请回答1988》德善阿泽婚礼混剪</h3>
+<p class="video-desc">从双门洞的青梅竹马到步入婚姻殿堂,每一帧都是最温暖的青春与爱情。</p>
+<div class="video-meta"><span><i>👁</i>528万</span><span><i>👍</i>5.6万</span></div>
+<div class="video-tags"><span class="tag">经典</span><span class="tag">混剪</span><span class="tag">治愈系</span></div>
+</div>
+</div>
+<div class="video-card fade-in">
+<div class="video-thumbnail" style="background:linear-gradient(135deg,#7a2121,#c0392b)">
+<span class="ctag"><i>🐉</i> 奇幻</span>
+<button class="play-btn">▶</button>
+<span class="video-duration">08:56</span>
+</div>
+<div class="video-info">
+<h3 class="video-title">《权游》雪诺与龙妈对峙名场面</h3>
+<p class="video-desc">铁王座前的情感决裂,艾米莉亚与基特的巅峰演技对决,权游最终季最震撼时刻。</p>
+<div class="video-meta"><span><i>👁</i>945万</span><span><i>👍</i>4.8万</span></div>
+<div class="video-tags"><span class="tag-video">主推</span><span class="tag">名场面</span><span class="tag">史诗</span></div>
+</div>
+</div>
+<div class="video-card fade-in">
+<div class="video-thumbnail" style="background:linear-gradient(135deg,#2d4a22,#4a7c39)">
+<span class="ctag"><i>👑</i> 宫斗</span>
+<button class="play-btn">▶</button>
+<span class="video-duration">15:32</span>
+</div>
+<div class="video-info">
+<h3 class="video-title">《甄嬛传》滴血认亲名场面回顾</h3>
+<p class="video-desc">皇后设局、甄嬛反杀,全员演技在线的高光宫斗戏,堪称国产剧经典教科书。</p>
+<div class="video-meta"><span><i>👁</i>812万</span><span><i>👍</i>6.1万</span></div>
+<div class="video-tags"><span class="tag">经典</span><span class="tag">群像戏</span><span class="tag">highlights</span></div>
+</div>
+</div>
+<div class="video-card fade-in">
+<div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1a1a,#4a4a4a)">
+<span class="ctag"><i>☢️</i> 史诗</span>
+<button class="play-btn">▶</button>
+<span class="video-duration">06:47</span>
+</div>
+<div class="video-info">
+<h3 class="video-title">《奥本海默》原子弹试爆IMAX原片</h3>
+<p class="video-desc">诺兰实拍核爆场景,极致音画冲击背后的历史沉思与科学家的道德困境。</p>
+<div class="video-meta"><span><i>👁</i>437万</span><span><i>👍</i>3.7万</span></div>
+<div class="video-tags"><span class="tag-video">主推</span><span class="tag">诺兰</span><span class="tag">IMAX</span></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===== 相关资讯 ===== -->
+<section id="section-news">
+<div class="section-header">
+<h2>相关资讯</h2>
+<p>影视行业观察与平台动态速递</p>
+<div class="section-divider"></div>
+</div>
+<div class="news-grid">
+<div class="news-card fade-in">
+<div class="news-date">2026-02-24</div>
+<h3 class="news-title">独播库2026年2月热播剧集排行榜出炉</h3>
+<p class="news-excerpt">悬疑剧《暗夜行者》登顶榜首,《三体》第二季讨论度持续攀升。古装仙侠题材迎来小爆发...</p>
+<a href="#" class="news-link">查看详情 →</a>
+</div>
+<div class="news-card fade-in">
+<div class="news-date">2026-02-18</div>
+<h3 class="news-title">独家专访:国产科幻剧如何突破技术瓶颈</h3>
+<p class="news-excerpt">记者对话视效总监,揭秘《三体》中"古筝行动"的CG制作全流程,以及国内特效工业化进程...</p>
+<a href="#" class="news-link">查看详情 →</a>
+</div>
+<div class="news-card fade-in">
+<div class="news-date">2026-02-12</div>
+<h3 class="news-title">高清修复版经典港片本周重磅上线</h3>
+<p class="news-excerpt">《英雄本色》《无间道》等经典之作以4K修复画质重新上线,影迷可在大屏重温港片黄金时代...</p>
+<a href="#" class="news-link">查看详情 →</a>
+</div>
+<div class="news-card fade-in">
+<div class="news-date">2026-02-06</div>
+<h3 class="news-title">2026年最受期待十部大制作电影盘点</h3>
+<p class="news-excerpt">从中美合拍史诗到独立科幻黑马,多种类型、多个国家的年度新片前瞻,部部都想进影院</p>
+<a href="#" class="news-link">查看详情 →</a>
+</div>
+<div class="news-card fade-in">
+<div class="news-date">2026-01-30</div>
+<h3 class="news-title">从《三体》到《流浪地球》:中国科幻影视崛起之路</h3>
+<p class="news-excerpt">深度分析中国科幻IP改编模式的转变,从视效升级到剧本打磨,工业化体系正在成熟...</p>
+<a href="#" class="news-link">查看详情 →</a>
+</div>
+<div class="news-card fade-in">
+<div class="news-date">2026-01-20</div>
+<h3 class="news-title">流媒体平台独播剧内容大战再升级</h3>
+<p class="news-excerpt">头部平台2026年片单陆续公布,独播内容成差异化核心,题材重叠与版权争夺愈发激烈...</p>
+<a href="#" class="news-link">查看详情 →</a>
+</div>
+</div>
+</section>
+<!-- ===== 常见问题FAQ ===== -->
+<section id="section-faq">
+<div class="section-header">
+<h2>常见<em>问题</em></h2>
+<p>关于影视剧作品的热门解答与幕后趣闻</p>
+</div>
+<div class="faq-list">
+<div class="faq-card active">
+<div class="faq-q">
+<i>🐛</i><h3>《三体》古筝行动在现实中可能实现吗？</h3><span class="chevron">▼</span>
+</div>
+<div class="faq-a">
+<ul>
+<li>古筝行动的灵感源自纳米科技中的"飞刃"概念,现实中已有实验室级纳米丝切割验证</li>
+<li>剧中用纳米丝切割巨轮的场景依托流体力学和材料学原理,具备理论可行性</li>
+<li>实际部署需要解决纳米丝耐腐蚀、抗拉伸等工程难题,剧集进行了艺术性简化</li>
+<li>中科院物理所曾发文科普,认为"飞刃"在原理上成立但工程实现尚需数十年</li>
+<li>该场景被科幻迷誉为中国科幻剧史上最硬核的名场面之一</li>
+</ul>
+</div>
+</div>
+<div class="faq-card">
+<div class="faq-q">
+<i>🕵️</i><h3>《漫长的季节》王阳死亡真相是什么？</h3><span class="chevron">▼</span>
+</div>
+<div class="faq-a">
+<ul>
+<li>王阳并非被谋杀,而是在沈墨遭遇危险时下水救人,不幸溺水身亡</li>
+<li>沈墨因愧疚与恐惧选择隐瞒关键细节,导致案件多年悬而未决</li>
+<li>王响追凶二十年的执念,本质上是对儿子善良本性的信任与弥补</li>
+<li>导演用三条时间线交叉叙事,最后一集才完整还原事故全貌</li>
+<li>该结局呼应了"每个人都要为自己的选择付出代价"的剧集主题</li>
+</ul>
+</div>
+</div>
+<div class="faq-card">
+<div class="faq-q">
+<i>🏡</i><h3>《请回答1988》为什么能成为治愈系天花板？</h3><span class="chevron">▼</span>
+</div>
+<div class="faq-a">
+<ul>
+<li>剧集用双门洞五个家庭的日常小事,还原了1980年代韩国邻里的温情岁月</li>
+<li>每一集都有独立的情感主题,从亲情、友情到初恋全覆盖</li>
+<li>导演申源浩擅长用细节伏笔,比如正焕的军官戒指最终成为遗憾的象征</li>
+<li>德善与阿泽的结局并非传统"主角第一"逻辑,而是人物弧光自然生长的结果</li>
+<li>剧中大量还原1988年奥运会、歌谣祭等真实历史事件,引发集体怀旧共鸣</li>
+</ul>
+</div>
+</div>
+<div class="faq-card">
+<div class="faq-q">
+<i>🐲</i><h3>《权力的游戏》龙妈为什么会在君临城选择焚城？</h3><span class="chevron">▼</span>
+</div>
+<div class="faq-a">
+<ul>
+<li>龙妈亲眼目睹弥桑黛被处决,加之小恶魔等人的背叛,彻底点燃了她的愤怒</li>
+<li>琼恩·雪诺的疏离让她感到权力与爱情的双重失败,心理防线崩溃</li>
+<li>剧集通过前几季的困境铺垫,暗示她体内的"疯王基因"逐渐觉醒</li>
+<li>坦格利安家族"疯王"的阴影始终是龙妈性格的隐性炸弹</li>
+<li>编剧最终选择"屠龙者终成恶龙"的悲剧逻辑,虽然争议大但符合原著基调</li>
+</ul>
+</div>
+</div>
+<div class="faq-card">
+<div class="faq-q">
+<i>👑</i><h3>《甄嬛传》甄嬛回宫后为何第一个收拾安陵容？</h3><span class="chevron">▼</span>
+</div>
+<div class="faq-a">
+<ul>
+<li>安陵容背叛姐妹情谊直接导致沈眉庄的难产而死,这是甄嬛最深的伤痕</li>
+<li>安陵容在宫中根基浅、党羽少,是甄嬛能够最快突破的突破口</li>
+<li>甄嬛需要通过雷霆手段震慑其他势力,安陵容是最合适的"杀鸡儆猴"</li>
+<li>安陵容手中的香料、药方等秘密极易被查出破绽,甄嬛深谙其弱点</li>
+<li>两人从同盟到仇敌的过程,折射出深宫权力对人性异化的终极宿命</li>
+</ul>
+</div>
+</div>
+<div class="faq-card">
+<div class="faq-q">
+<i>🔬</i><h3>《奥本海默》中爱因斯坦与奥本海默的湖边对话有何深意？</h3><span class="chevron">▼</span>
+</div>
+<div class="faq-a">
+<ul>
+<li>对话是诺兰虚构但基于二人真实精神状态的演绎,表现两位物理学家共同的道德焦虑</li>
+<li>爱因斯坦的"你不得不面对你的成就"台词,预言了奥本海默日后的遭遇</li>
+<li>这场戏在片头和片尾两次出现,形成闭环叙事,暗喻因果循环</li>
+<li>奥本海默在晚年被政治审查与内疚感同时折磨,对话成了他内心挣扎的投射</li>
+<li>诺兰用这场戏表达科学进步与人性责任之间的永恒矛盾</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- ===== 评论留言 ===== -->
+<section id="section-comment">
+<div class="section-header">
+<h2>用户<em>留言</em></h2>
+<p>看看剧迷们都说了什么</p>
+<div class="section-divider"></div>
+</div>
+<div class="comment-wrap">
+<div class="comment-form">
+<div class="inner">
+<input type="text" placeholder="你的昵称" maxlength="12">
+<textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+<button class="comment-btn">↑ 发布留言</button>
+</div>
+</div>
+<div class="comment-list" id="comment-list">
+<div class="comment-card">
+<div class="comment-head">
+<div class="c-avatar">影</div>
+<span class="c-name">追剧狂想曲</span>
+<span class="c-date">2026-02-26 21:14</span>
+</div>
+<div class="c-tags"><span>🔥 热议</span></div>
+<p class="c-content">独播库的4K修复效果真不错,老片子比蓝光还清晰,期待更多经典修复上线!</p>
+<div class="c-footer"><span class="reply">回复</span><span><span class="like-btn">👍 328</span> 💬 12</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===== 页脚 ===== -->
+<footer>
+<div class="container">
+<p>© 2026 www. <span>独播库</span> 保留所有权利</p>
+<p>本站所有影视资源均来自互联网公开内容,仅供技术交流与学习参考。请在下载后24小时内删除。</p>
+<p>若内容侵犯了您的权益,请联系我们及时处理。</p>
+</div>
+</footer>
+<!-- ===== 结构化数据 ===== -->
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@graph":[
+{
+"@type":"FAQPage",
+"mainEntity":[
+{"@type":"Question","name":"《三体》古筝行动在现实中可能实现吗?","acceptedAnswer":{"@type":"Answer","text":"古筝行动的灵感源自纳米科技中的'飞刃'概念,现实中已有实验室级纳米丝切割验证。剧中用纳米丝切割巨轮的场景依托流体力学和材料学原理,具备理论可行性。实际部署需要解决纳米丝耐腐蚀、抗拉伸等工程难题,剧集进行了艺术性简化。中科院物理所曾发文科普,认为'飞刃'在原理上成立但工程实现尚需数十年。该场景被科幻迷誉为中国科幻剧史上最硬核的名场面之一。"}},
+{"@type":"Question","name":"《漫长的季节》王阳死亡真相是什么?","acceptedAnswer":{"@type":"Answer","text":"王阳并非被谋杀,而是在沈墨遭遇危险时下水救人,不幸溺水身亡。沈墨因愧疚与恐惧选择隐瞒关键细节,导致案件多年悬而未决。王响追凶二十年的执念,本质上是对儿子善良本性的信任与弥补。导演用三条时间线交叉叙事,最后一集才完整还原事故全貌。该结局呼应了'每个人都要为自己的选择付出代价'的剧集主题。"}},
+{"@type":"Question","name":"《请回答1988》为什么能成为治愈系天花板?","acceptedAnswer":{"@type":"Answer","text":"剧集用双门洞五个家庭的日常小事,还原了1980年代韩国邻里的温情岁月。每一集都有独立的情感主题,从亲情、友情到初恋全覆盖。导演申源浩擅长用细节伏笔,比如正焕的军官戒指最终成为遗憾的象征。德善与阿泽的结局并非传统'主角第一'逻辑,而是人物弧光自然生长的结果。剧中大量还原1988年奥运会、歌谣祭等真实历史事件,引发集体怀旧共鸣。"}},
+{"@type":"Question","name":"《权力的游戏》龙妈为什么会在君临城选择焚城?","acceptedAnswer":{"@type":"Answer","text":"龙妈亲眼目睹弥桑黛被处决,加之小恶魔等人的背叛,彻底点燃了她的愤怒。琼恩·雪诺的疏离让她感到权力与爱情的双重失败,心理防线崩溃。剧集通过前几季的困境铺垫,暗示她体内的'疯王基因'逐渐觉醒。坦格利安家族'疯王'的阴影始终是龙妈性格的隐性炸弹。编剧最终选择'屠龙者终成恶龙'的悲剧逻辑,虽然争议大但符合原著基调。"}},
+{"@type":"Question","name":"《甄嬛传》甄嬛回宫后为何第一个收拾安陵容?","acceptedAnswer":{"@type":"Answer","text":"安陵容背叛姐妹情谊直接导致沈眉庄的难产而死,这是甄嬛最深的伤痕。安陵容在宫中根基浅、党羽少,是甄嬛能够最快突破的突破口。甄嬛需要通过雷霆手段震慑其他势力,安陵容是最合适的'杀鸡儆猴'。安陵容手中的香料、药方等秘密极易被查出破绽,甄嬛深谙其弱点。两人从同盟到仇敌的过程,折射出深宫权力对人性异化的终极宿命。"}},
+{"@type":"Question","name":"《奥本海默》中爱因斯坦与奥本海默的湖边对话有何深意?","acceptedAnswer":{"@type":"Answer","text":"对话是诺兰虚构但基于二人真实精神状态的演绎,表现两位物理学家共同的道德焦虑。爱因斯坦的'你不得不面对你的成就'台词,预言了奥本海默日后的遭遇。这场戏在片头和片尾两次出现,形成闭环叙事,暗喻因果循环。奥本海默在晚年被政治审查与内疚感同时折磨,对话成了他内心挣扎的投射。诺兰用这场戏表达科学进步与人性责任之间的永恒矛盾。"}}
+]},
+{
+"@type":"VideoObject",
+"name":"独播库精选热门视频",
+"description":"独播库平台精选的热门影视片段与深度解说视频集合。",
+"thumbnailUrl":"/video-cover.jpg",
+"uploadDate":"2026-02-27",
+"publisher":{"@type":"Organization","name":"独播库"}
+},
+{
+"@type":"Article",
+"headline":"独播库相关资讯",
+"description":"影视行业观察、热剧解析与平台动态更新。",
+"datePublished":"2026-02-24",
+"publisher":{"@type":"Organization","name":"独播库"}
+}
+]
+}
+</script>
+<script>
+// ===== 通用JS逻辑 =====
+// 页面加载淡入
+document.addEventListener('DOMContentLoaded',function(){
+document.body.style.opacity='1';
+document.querySelectorAll('.fade-in').forEach(function(el){
+var io=new IntersectionObserver(function(entries){
+entries.forEach(function(e){
+if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}
+})
+},{threshold:.15});
+io.observe(el);
+});
+// 滚动进度条
+var bar=document.getElementById('progress');
+window.addEventListener('scroll',function(){
+var sc=window.scrollY/(document.documentElement.scrollHeight-window.innerHeight);
+bar.style.width=(sc*100)+'%';
+});
+// FAQ手风琴
+document.querySelectorAll('.faq-card').forEach(function(card){
+card.querySelector('.faq-q').addEventListener('click',function(){
+var isActive=card.classList.contains('active');
+document.querySelectorAll('.faq-card').forEach(function(c){c.classList.remove('active')});
+if(!isActive)card.classList.add('active');
+});
+});
+// 粒子背景
+var canvas=document.getElementById('particles'),ctx=canvas.getContext('2d');
+canvas.width=window.innerWidth;canvas.height=window.innerHeight;
+window.addEventListener('resize',function(){canvas.width=window.innerWidth;canvas.height=window.innerHeight});
+var parts=[];
+for(var i=0;i<60;i++){
+parts.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*2+1,dx:(Math.random()-.5)*.3,dy:(Math.random()-.5)*.3,o:Math.random()*.6+.2});
+}
+function draw(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+parts.forEach(function(p){
+ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+ctx.fillStyle='rgba(167,139,250,'+p.o+')';ctx.fill();
+p.x+=p.dx;p.y+=p.dy;
+if(p.x<0||p.x>canvas.width)p.dx*=-1;
+if(p.y<0||p.y>canvas.height)p.dy*=-1;
+});
+requestAnimationFrame(draw);
+}
+draw();
+// 生成50条评论
+var comments=[
+{name:'追剧狂想曲',avatar:'影',date:'2026-02-26 21:14',tag:'热议',content:'独播库的4K修复效果真不错,老片子比蓝光还清晰,期待更多经典修复上线!',likes:328,replies:12},
+{name:'夜半三更',avatar:'夜',date:'2026-02-26 19:32',tag:'催更',content:'《三体》第二季到底什么时候更?已经刷了三遍第一季了,急急急!',likes:215,replies:8},
+{name:'影视老炮',avatar:'炮',date:'2026-02-26 16:08',tag:'观点',content:'说实话独播库的资源分类做得挺舒服,科幻和悬疑分很清楚,找片效率高。',likes:186,replies:5},
+{name:'柠檬薄荷糖',avatar:'柠',date:'2026-02-26 13:45',tag:'好评',content:'在这追完了《漫长的季节》,哭死我了。站内弹幕氛围也很好,没人剧透。',likes:142,replies:6},
+{name:'想看不敢看',avatar:'怕',date:'2026-02-26 11:20',tag:'讨论',content:'有人一起看恐怖片板块吗?一个人不敢点开系列,求组队!',likes:98,replies:15},
+{name:'板凳瓜子备好',avatar:'瓜',date:'2026-02-26 09:55',tag:'热议',content:'每天吃饭就靠独播库下饭了,综艺更新是真快,当天就上字幕了。',likes:120,replies:3},
+{name:'宅家追剧帝',avatar:'宅',date:'2026-02-26 08:10',tag:'好评',content:'会员价格很良心,还是无广告的。比起其他平台动不动秒杀,这里实在。',likes:256,replies:10},
+{name:'剧评人老李',avatar:'评',date:'2026-02-26 07:43',tag:'理性',content:'从内容深度讲,独播库的解说视频质量在同类站里算中上,文案明显用心。',likes:89,replies:4},
+{name:'屏幕前的猫',avatar:'猫',date:'2026-02-25 22:18',tag:'催更',content:'什么时候上《怪奇物语》第五季?等好久了,希望独播库能同步。',likes:187,replies:9},
+{name:'深夜放映厅',avatar:'深',date:'2026-02-25 20:05',tag:'讨论',content:'《奥本海默》那段试爆戏,用家庭影院看简直头皮发麻,音效太震撼了。',likes:164,replies:7},
+{name:'爆米花配剧',avatar:'爆',date:'2026-02-25 17:30',tag:'好评',content:'下载速度是真的快,一个2G的片源一分钟就下来了,五颗星。',likes:203,replies:2},
+{name:'神经刀影迷',avatar:'刀',date:'2026-02-25 15:44',tag:'观点',content:'资源库还是得多收录一些小众文艺片,商业片太多,艺术片不够看。',likes:75,replies:11},
+{name:'云上看剧',avatar:'云',date:'2026-02-25 14:02',tag:'热议',content:'在独播库补完了《请回答1988》,双门洞永远是我的精神老家。',likes:312,replies:8},
+{name:'剧集收割机',avatar:'割',date:'2026-02-25 12:36',tag:'好评',content:'相比其他网站,独播库的播放源稳定性好多了,几乎不卡。',likes:145,replies:3},
+{name:'理性观影人',avatar:'理',date:'2026-02-25 10:21',tag:'理性',content:'希望独播库能多出一些剧评深度内容,不光是资源,还有知识分享。',likes:67,replies:5},
+{name:'追剧不熬夜',avatar:'追',date:'2026-02-25 09:18',tag:'讨论',content:'《甄嬛传》的弹幕永远是最精彩的,每次都有新发现。',likes:178,replies:6},
+{name:'麻辣香锅剧',avatar:'辣',date:'2026-02-25 08:45',tag:'热议',content:'一个人看完了《寂静之地》,胆子都练出来了,感谢独播库的恐怖片专栏。',likes:94,replies:7},
+{name:'老电影时光',avatar:'时',date:'2026-02-24 23:30',tag:'好评',content:'修复的《英雄本色》画质太感人了,想起小时候在录像厅的日子。',likes:288,replies:14},
+{name:'新番快报',avatar:'番',date:'2026-02-24 21:08',tag:'催更',content:'动漫区4月新番预告啥时候上线?急等!',likes:102,replies:2},
+{name:'国产剧守望',avatar:'望',date:'2026-02-24 19:26',tag:'观点',content:'独播库的国产剧同步速度是真的快,基本电视台播完半小时就有资源了。',likes:156,replies:4},
+{name:'VFX狂热粉',avatar:'幻',date:'2026-02-24 17:52',tag:'讨论',content:'《三体》的古筝行动我逐帧看了好几遍,纳米丝的物理效果做得太细了。',likes:201,replies:9},
+{name:'沙发土豆',avatar:'土',date:'2026-02-24 15:40',tag:'好评',content:'电视端APP做得也很流畅,投屏功能比很多视频站都好用。',likes:88,replies:3},
+{name:'反套路联盟',avatar:'反',date:'2026-02-24 13:35',tag:'热议',content:'《漫长的季节》那个结尾,明明猜到了还是哭得稀里哗啦,靠独播库的弹幕才缓过来。',likes:267,replies:13},
+{name:'滤镜收藏家',avatar:'滤',date:'2026-02-24 11:22',tag:'理性',content:'希望站内能加一个画质滤镜选项,有些老片子的噪点想手动调一下。',likes:56,replies:4},
+{name:'片荒救星',avatar:'救',date:'2026-02-24 09:47',tag:'好评',content:'独播库的片单推荐每周都更新,我的片荒全靠它了。',likes:134,replies:2},
+{name:'逐帧拉片者',avatar:'帧',date:'2026-02-24 08:05',tag:'观点',content:'相比流量平台,独播库更像一个纯粹的影视资料馆,这一点我很喜欢。',likes:111,replies:5},
+{name:'三体迷弟',avatar:'体',date:'2026-02-23 22:40',tag:'热议',content:'古筝行动那段配乐绝了,希望官方能出原声带!',likes:199,replies:7},
+{name:'戏剧与远方',avatar:'戏',date:'2026-02-23 21:16',tag:'讨论',content:'追完了全集的《繁花》,感觉王家卫的镜头语言在独播库看太有味道了。',likes:176,replies:8},
+{name:'剧透小能手',avatar:'透',date:'2026-02-23 19:04',tag:'热议',content:'小声说一句,《庆余年》第三季剧本据说已经在写了,大家别急。',likes:245,replies:21},
+{name:'蓝色多瑙河',avatar:'蓝',date:'2026-02-23 16:33',tag:'理性',content:'字幕组的翻译质量很高,遇到专业术语还会加注释,良心。',likes:92,replies:3},
+{name:'AI观影人',avatar:'AI',date:'2026-02-23 14:28',tag:'讨论',content:'我用AI分析了独播库的推荐算法,还挺准的,确实符合我口味。',likes:73,replies:6},
+{name:'黑白电影控',avatar:'白',date:'2026-02-23 12:50',tag:'好评',content:'能看到《卡萨布兰卡》的4K修复版,真是太好了。',likes:222,replies:4},
+{name:'剧圈情报员',avatar:'报',date:'2026-02-23 10:15',tag:'热议',content:'据说独播库下周要上线一批冷门东欧电影,文艺片爱好者冲啊!',likes:154,replies:9},
+{name:'漫威无限刷',avatar:'漫',date:'2026-02-23 09:30',tag:'催更',content:'求更新《复联5》预告片的详细解析,期待值拉满了。',likes:138,replies:5},
+{name:'悬疑烧脑控',avatar:'悬',date:'2026-02-23 07:48',tag:'讨论',content:'有没有人觉得《河边的错误》结尾其实是开放式的?在独播库看了两遍。',likes:190,replies:12},
+{name:'动漫二周目',avatar:'漫2',date:'2026-02-22 23:12',tag:'好评',content:'独播库的动漫区太全了,连《钢炼》这种老番都有高清版。',likes:161,replies:3},
+{name:'纪录片之魂',avatar:'纪',date:'2026-02-22 21:40',tag:'观点',content:'纪录片板块能不能再大一点?想看更多自然和宇宙题材的。',likes:84,replies:4},
+{name:'夜跑看剧族',avatar:'跑',date:'2026-02-22 18:25',tag:'讨论',content:'一边跑步机一边用独播库刷剧,已经是我的固定节目了。',likes:127,replies:2},
+{name:'港片回忆录',avatar:'港',date:'2026-02-22 15:55',tag:'热议',content:'《无间道》修复版上线那天,朋友圈都炸了,独播库这次干得漂亮。',likes:310,replies:15},
+{name:'键盘影评人',avatar:'键',date:'2026-02-22 13:20',tag:'理性',content:'希望站内的评分系统能更细一点,现在只有顶和踩,不够表达。',likes:61,replies:6},
+{name:'午夜场常客',avatar:'夜2',date:'2026-02-22 10:46',tag:'好评',content:'深夜看恐怖片,独播库的播放器暗色模式太贴心了,不刺眼。',likes:105,replies:2},
+{name:'喝咖啡看戏',avatar:'咖',date:'2026-02-22 09:03',tag:'观点',content:'独播库的资讯文章写得还不错,不是那种标题党,有真内容。',likes:95,replies:3},
+{name:'小岛平躺生',avatar:'岛',date:'2026-02-21 22:37',tag:'热议',content:'在岛上断网一个月,回来发现独播库又更新了超多新剧,爽到!',likes:178,replies:7},
+{name:'电影美学癖',avatar:'美',date:'2026-02-21 20:22',tag:'好评',content:'每一帧都能截图当壁纸,独播库的压画质做得很克制,保留了质感。',likes:233,replies:8},
+{name:'周末刷剧狂',avatar:'狂',date:'2026-02-21 17:33',tag:'催更',content:'周末连续刷了两天,库存告急,求更多上新!',likes:144,replies:3},
+{name:'剧情侦探',avatar:'侦',date:'2026-02-21 14:12',tag:'讨论',content:'整理了《隐秘的角落》的细节线索,才发现导演藏了太多彩蛋,佩服!',likes:289,replies:14},
+{name:'音响发烧友',avatar:'烧',date:'2026-02-21 12:30',tag:'理性',content:'独播库的杜比全景声专区太赞了,配合我的家庭影院简直完美。',likes:81,replies:4},
+{name:'米哈游绝缘体',avatar:'绝',date:'2026-02-21 10:18',tag:'好评',content:'不玩游戏只看剧,独播库就是我的本命APP,简洁没广告。',likes:119,replies:2},
+{name:'雪夜看剧人',avatar:'雪',date:'2026-02-21 08:05',tag:'热议',content:'下雪天窝在沙发上看《请回答1988》,这个冬天圆满了。',likes:347,replies:16},
+{name:'日剧小迷妹',avatar:'迷',date:'2026-02-20 22:40',tag:'讨论',content:'独播库的日剧板块最近上新有点少,求更多绫濑遥的作品~',likes:87,replies:5},
+{name:'电影马拉松',avatar:'马',date:'2026-02-20 19:55',tag:'好评',content:'周末连着看了三部长电影,播放器一次都没崩,稳。',likes:159,replies:3}
+];
+var list=document.getElementById('comment-list');
+list.innerHTML='';
+comments.forEach(function(c,i){
+var avText=c.avatar.charAt(0);
+var card=document.createElement('div');
+card.className='comment-card fade-in';
+card.style.animationDelay=(i*.02)+'s';
+card.innerHTML='<div class="comment-head"><div class="c-avatar">'+avText+'</div><span class="c-name">'+c.name+'</span><span class="c-date">'+c.date+'</span></div><div class="c-tags"><span>'+c.tag+'</span></div><p class="c-content">'+c.content+'</p><div class="c-footer"><span class="reply">回复</span><span><span class="like-btn">👍 '+c.likes+'</span> 💬 '+c.replies+'</span></div>';
+list.appendChild(card);
+});
+});
+</script>
+</body>
+</html>
